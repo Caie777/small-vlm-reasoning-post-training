@@ -1,0 +1,14 @@
+[
+  {
+    "id": "solid-red",
+    "image": "red.png",
+    "edge": 128,
+    "prompt": "What is the main color? Reply with one word.",
+    "expected": {
+      "kind": "term",
+      "value": [
+        "red"
+      ]
+    }
+  }
+]
